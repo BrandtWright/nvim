@@ -39,7 +39,7 @@ M.tools = {
   { section = "core", name = "python3", level = "optional", reason = "pip-based Mason tools, e.g. ansible-lint (also needs the venv module)" },
   { section = "features", name = "snote", level = "optional", reason = "slipbox: :SlipNew / :SlipEdit / save" },
   { section = "features", name = "xrdb", level = "optional", reason = "spf palette from xresources (falls back to baked-in colors)" },
-  { section = "features", name = "find-dotfiles", level = "optional", reason = "<leader>f. dotfiles picker" },
+  { section = "features", name = "dotfile-list", level = "optional", reason = "<leader>f. dotfiles picker" },
   { section = "features", name = "dict", level = "optional", reason = "<leader>sw dictionary lookup" },
   { section = "features", name = "pandoc", level = "optional", reason = "markdown export (<leader>mp / HTML)" },
   { section = "features", name = "zathura", level = "optional", reason = "markdown PDF preview (<leader>mp)" },

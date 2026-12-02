@@ -22,7 +22,7 @@ Optional, enabling specific features:
 - **[`snote`][snote]** — required by the slipbox (`:SlipNew` / `:SlipEdit` / save).
 - **`dict`**, **`pandoc`** + **`zathura`** — used by individual
   keymaps/ftplugins (dictionary lookup, markdown export).
-- **`find-dotfiles`** — backs the `<leader>f.` dotfiles picker.
+- **`dotfile-list`** — backs the `<leader>f.` dotfiles picker.
 - **`tmux`** — zen mode toggles the tmux status bar (only inside tmux).
 - **`lazygit`** — `<leader>gg` (LazyVim maps it only when installed).
 - **`ranger`**, **`vifm`** — `:Ranger` / `:Vifm` and the `_` keymap (fm-nvim).

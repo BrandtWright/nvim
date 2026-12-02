@@ -42,10 +42,10 @@ return {
           Snacks.picker.files({
             finder = function()
               -- argv form: no shell, so the call can't be derailed by quoting.
-              local dotfiles = vim.fn.systemlist({ "find-dotfiles" })
+              local dotfiles = vim.fn.systemlist({ "dotfile-list" })
               if vim.v.shell_error ~= 0 then
                 require("bw.util.notification").error(
-                  "find-dotfiles failed: " .. table.concat(dotfiles, " "),
+                  "dotfile-list failed: " .. table.concat(dotfiles, " "),
                   "Dotfiles"
                 )
                 return {}
