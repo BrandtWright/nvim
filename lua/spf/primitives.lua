@@ -24,7 +24,7 @@ return {
 
   red = { fg = colors.red },
   red_on_black = { fg = colors.red, bg = colors.black },
-  red_underline = { fg = colors.red, underline = true },
+  red_undercurl = { undercurl = true, fg = colors.red },
   -- Only the line is red: the text keeps the color it has.
   undercurl_red = { undercurl = true, sp = colors.red },
   red_bold = { bold = true, fg = colors.red },

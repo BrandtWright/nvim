@@ -11,7 +11,7 @@ return {
   -- hl-DiagnosticSignError
   DiagnosticSignError = "DiagnosticVirtualTextError",
   -- hl-DiagnosticUnderlineError
-  DiagnosticUnderlineError = "red_underline",
+  DiagnosticUnderlineError = "red_undercurl",
 
   -- hl-DiagnosticWarn
   DiagnosticWarn = "yellow",
