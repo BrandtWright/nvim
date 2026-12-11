@@ -25,7 +25,9 @@ return {
 
       local my_opts = {
         completion = {
-          menu = { border = "single" },
+          -- No border: the menu is a step lighter than the document, which
+          -- sets it apart, as menus are in GTK and Qt.
+          menu = { border = "none" },
           documentation = { window = { border = "single" } },
           list = {
             selection = {
