@@ -80,6 +80,8 @@ return {
   },
 
   nothing_on_visual = { bg = colors.visual_selection },
+  -- Pmenu: menus sit a step above the document, as in GTK and Qt
+  nothing_on_secondary_accent = { bg = colors.secondary_accent_background },
   nothing_on_cursorline = { bg = colors.cursorline },
   nothing_on_black = { bg = colors.black },
   nothing_on_dark_green = { bg = colors.dark_green },

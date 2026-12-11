@@ -127,7 +127,7 @@ return {
 
   -- hl-Pmenu
   -- Popup menu: Normal item.
-  Pmenu = "nothing_on_black",
+  Pmenu = "nothing_on_secondary_accent",
 
   -- hl-PmenuSel
   -- Popup menu: Selected item. Combined with |hl-Pmenu|. The accent, inverted,
