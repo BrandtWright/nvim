@@ -73,7 +73,7 @@ return {
     bg = colors.secondary_accent_background,
   },
 
-  --= None
+  -- Cursor, PmenuSel
   tertiary_accent = {
     fg = colors.tertiary_accent_foreground,
     bg = colors.tertiary_accent_background,

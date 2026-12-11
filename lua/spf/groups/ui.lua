@@ -130,16 +130,19 @@ return {
   Pmenu = "nothing_on_black",
 
   -- hl-PmenuSel
-  -- Popup menu: Selected item. Combined with |hl-Pmenu|.
-  PmenuSel = "nothing_on_visual",
+  -- Popup menu: Selected item. Combined with |hl-Pmenu|. The accent, inverted,
+  -- as the chosen row is in GTK and Qt menus, dmenu and vifm's tabs: the picker
+  -- and the file tree link their cursor line here too.
+  PmenuSel = "tertiary_accent",
 
   -- hl-PmenuSbar
-  -- Popup menu: Scrollbar.
-  PmenuSbar = "PmenuSel",
+  -- Popup menu: Scrollbar. Grey, as the selected item was: the accent is
+  -- for the chosen row only.
+  PmenuSbar = "nothing_on_visual",
 
   -- hl-PmenuThumb
   -- Popup menu: Thumb of the scrollbar.
-  PmenuThumb = "PmenuSel",
+  PmenuThumb = "nothing_on_visual",
 
   -- hl-PmenuMatch
   -- Popup menu: Matched text in normal item. Combined with
