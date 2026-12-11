@@ -144,6 +144,12 @@ return {
   -- Popup menu: Thumb of the scrollbar.
   PmenuThumb = "nothing_on_visual",
 
+  -- hl-PmenuBorder
+  -- Popup menu: the border ('pumborder'; blink.cmp's menu border links here).
+  -- On the menu's background, so the border cells don't show the document's
+  -- colour between the line and the menu.
+  PmenuBorder = "bright_black_on_secondary_accent",
+
   -- hl-PmenuMatch
   -- Popup menu: Matched text in normal item. Combined with
   -- |hl-Pmenu|.

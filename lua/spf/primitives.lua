@@ -19,6 +19,8 @@ return {
   black_on_green = { fg = colors.black, bg = colors.green },
 
   bright_black = { fg = colors.bright_black },
+  -- PmenuBorder: the menu's border on the menu's own background
+  bright_black_on_secondary_accent = { fg = colors.bright_black, bg = colors.secondary_accent_background },
   bright_black_bold = { bold = true, fg = colors.bright_black },
   bright_black_strikethrough = { strikethrough = true, fg = colors.bright_black },
 

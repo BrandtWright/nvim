@@ -20,7 +20,7 @@ return {
         vim.cmd("hi! link BlinkCmpDoc Normal")
         vim.cmd("hi! link BlinkCmpDocSeparator WinSeparator")
         vim.cmd("hi! link BlinkCmpDocBorder FloatBorder")
-        vim.cmd("hi! link BlinkCmpMenuBorder FloatBorder")
+        vim.cmd("hi! link BlinkCmpMenuBorder PmenuBorder")
       end)
 
       local my_opts = {
