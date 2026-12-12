@@ -10,4 +10,8 @@ return {
   diffFile = {},
   diffNewFile = {},
   diffLine = {},
+
+  -- snacks.nvim's pickers: the current row is the chosen row in a list, as in
+  -- the completion menu (PmenuSel), dmenu and the terminal's lists
+  SnacksPickerListCursorLine = c("selected_item"),
 }
