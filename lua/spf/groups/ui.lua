@@ -68,6 +68,10 @@ return {
   -- Diff mode: Changed text within a changed line. |diff.txt|
   DiffText = c("changed_text"),
 
+  -- hl-DiffTextAdd
+  -- Diff mode: Added text within a changed line (Neovim 0.12; DiffText before).
+  DiffTextAdd = c("added_text"),
+
   -- hl-EndOfBuffer
   -- Filler lines (~) after the end of the buffer.
   -- By default, this is highlighted like |hl-NonText|.

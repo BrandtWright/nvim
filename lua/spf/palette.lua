@@ -31,6 +31,7 @@ return {
   dark_yellow = p("ui", "diff_change") or "#241b00", --  hsl(45 100% 7%)
   dark_red = p("ui", "diff_delete") or "#2a1313", --  hsl(0 38% 12%)
   dark_blue = p("ui", "diff_text") or "#0e1423", --  hsl(223 43% 10%)
+  strong_green = p("ui", "diff_add_text") or "#2a4631", --  hsl(135 25% 22%)
 
   primary_accent_foreground = p("ui", "primary_accent_foreground") or "#a8948a", --  hsl(20 15% 60%)
   primary_accent_background = p("ui", "primary_accent_background") or "#221c19", --  hsl(20 15% 12%)

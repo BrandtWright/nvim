@@ -36,6 +36,7 @@ M.fallbacks = {
   changed_line = { bg = colors.dark_yellow },
   removed_line = { bg = colors.dark_red },
   changed_text = { bg = colors.dark_blue },
+  added_text = { bg = colors.strong_green },
   heading_1 = { fg = colors.bright_red, style = "bold" },
   heading_2 = { fg = colors.red, style = "bold" },
   heading_3 = { fg = colors.bright_orange, style = "bold" },
