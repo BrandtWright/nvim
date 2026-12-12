@@ -4,7 +4,7 @@
 local p = require("spf.shared").palette
 
 return {
-  black = p("normal", "black") or "#1a130f", --  oklch(19.4% 0.014 51)
+  black = p("normal", "black") or "#191410", --  oklch(19.6% 0.011 61)
   white = p("normal", "white") or "#e9dab6", --  oklch(89.1% 0.050 88)
   red = p("normal", "red") or "#cb8781", --  oklch(69.1% 0.085 25)
   yellow = p("normal", "yellow") or "#c7bc7c", --  oklch(78.9% 0.084 100)
@@ -13,9 +13,10 @@ return {
   blue = p("normal", "blue") or "#86a7d2", --  oklch(72% 0.073 255)
   magenta = p("normal", "magenta") or "#a690c0", --  oklch(69% 0.073 305)
   orange = p("normal", "orange") or "#d7a178", --  oklch(75% 0.085 58)
+  gold = p("normal", "gold") or "#9a8044", --  oklch(61.1% 0.085 86)
   rose = p("normal", "rose") or "#de9ebc", --  oklch(76.9% 0.085 350)
 
-  bright_black = p("bright", "black") or "#74665d", --  oklch(52.1% 0.023 55)
+  bright_black = p("bright", "black") or "#877366", --  oklch(57.1% 0.032 55)
   bright_white = p("bright", "white") or "#f5eedc", --  oklch(95% 0.025 89)
   bright_red = p("bright", "red") or "#e69f99", --  oklch(77% 0.086 25)
   bright_yellow = p("bright", "yellow") or "#e1d695", --  oklch(87% 0.084 100)
@@ -25,7 +26,7 @@ return {
   bright_magenta = p("bright", "magenta") or "#bfa9da", --  oklch(77% 0.073 305)
   bright_orange = p("bright", "orange") or "#f2ba90", --  oklch(83% 0.085 58)
   bright_rose = p("bright", "rose") or "#f9b7d6", --  oklch(84.9% 0.086 349)
-  bright_gold = p("bright", "gold") or "#be9c63", --  oklch(71.1% 0.085 80)
+  bright_gold = p("bright", "gold") or "#b3985c", --  oklch(69.1% 0.085 86)
 
   dark_green = p("ui", "diff_add") or "#233323", --  oklch(30.2% 0.035 145)
   dark_yellow = p("ui", "diff_change") or "#322e19", --  oklch(29.9% 0.035 99)
@@ -33,13 +34,13 @@ return {
   dark_blue = p("ui", "diff_text") or "#534c24", --  oklch(41.4% 0.059 100)
   strong_green = p("ui", "diff_add_text") or "#2d452e", --  oklch(36.3% 0.049 145)
 
-  primary_accent_foreground = p("ui", "primary_accent_foreground") or "#a3958c", --  oklch(67.9% 0.021 55)
-  primary_accent_background = p("ui", "primary_accent_background") or "#231c18", --  oklch(23.3% 0.013 52)
-  secondary_accent_foreground = p("ui", "secondary_accent_foreground") or "#a3958c", --  oklch(67.9% 0.021 55)
-  secondary_accent_background = p("ui", "secondary_accent_background") or "#2d2621", --  oklch(27.5% 0.014 58)
-  tertiary_accent_foreground = p("ui", "tertiary_accent_foreground") or "#231c18", --  oklch(23.3% 0.013 52)
-  tertiary_accent_background = p("ui", "tertiary_accent_background") or "#a3958c", --  oklch(67.9% 0.021 55)
-  cursorline = p("ui", "cursor_line") or "#231c18", --  oklch(23.3% 0.013 52)
-  selected_item = p("ui", "selected_item_background") or "#3f3b38", --  oklch(35.5% 0.008 59)
-  visual_selection = p("ui", "visual_selection") or "#35312e", --  oklch(31.6% 0.008 59)
+  primary_accent_foreground = p("ui", "primary_accent_foreground") or "#ab9383", --  oklch(68% 0.037 56)
+  primary_accent_background = p("ui", "primary_accent_background") or "#231d18", --  oklch(23.6% 0.013 62)
+  secondary_accent_foreground = p("ui", "secondary_accent_foreground") or "#ab9383", --  oklch(68% 0.037 56)
+  secondary_accent_background = p("ui", "secondary_accent_background") or "#2e2621", --  oklch(27.6% 0.015 54)
+  tertiary_accent_foreground = p("ui", "tertiary_accent_foreground") or "#231d18", --  oklch(23.6% 0.013 62)
+  tertiary_accent_background = p("ui", "tertiary_accent_background") or "#ab9383", --  oklch(68% 0.037 56)
+  cursorline = p("ui", "cursor_line") or "#231d18", --  oklch(23.6% 0.013 62)
+  selected_item = p("ui", "selected_item_background") or "#443932", --  oklch(35.4% 0.020 54)
+  visual_selection = p("ui", "visual_selection") or "#392f29", --  oklch(31.4% 0.018 53)
 }
