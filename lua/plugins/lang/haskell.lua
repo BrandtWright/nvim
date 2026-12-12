@@ -10,4 +10,15 @@ return {
       vim.list_extend(opts.ensure_installed, { "fourmolu", "hlint" })
     end,
   },
+  {
+    -- haskell-language-server comes from the system, beside the GHC it must
+    -- match (haskell-tools starts it from the PATH). Mason can only install it
+    -- through ghcup, so without ghcup it would fail at every start.
+    "neovim/nvim-lspconfig",
+    opts = {
+      servers = {
+        hls = { mason = false },
+      },
+    },
+  },
 }

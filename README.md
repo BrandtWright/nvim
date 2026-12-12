@@ -29,8 +29,9 @@ Optional, enabling specific features:
 
 Language toolchains, needed only when working in that language:
 
-- **Haskell:** a GHC toolchain (e.g. via ghcup) for haskell-language-server;
-  **`cabal-fmt`** for `.cabal` formatting.
+- **Haskell:** GHC and **`haskell-language-server`** from the system, at
+  matching versions (Mason installs it only through ghcup, so it's left to
+  the system); **`cabal-fmt`** for `.cabal` formatting.
 - **Rust:** **`rust-analyzer`** (`rustup component add rust-analyzer`).
 - **Terraform:** **`terraform`** for formatting and validation; **`packer`**
   for HCL formatting.
