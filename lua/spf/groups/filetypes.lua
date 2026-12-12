@@ -23,7 +23,7 @@ return {
   markdownCodeBlock = "markdownCode",
   markdownCodeDelimiter = {},
   markdownBlockquote = {},
-  markdownListMarker = "bright_gold",
+  markdownListMarker = "Special",
   markdownOrderedListMarker = {},
   markdownRule = {},
   markdownHeadingRule = {},

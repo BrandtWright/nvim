@@ -79,8 +79,8 @@ return {
   -- preprocessor #if, #else, #endif, etc.
   PreCondit = "PreProc",
 
-  -- any special symbol
-  Special = "bright_gold",
+  -- any special symbol: a lighter orange, as part of a string but apart
+  Special = "bright_orange",
   -- special character in a constant
   SpecialChar = "Special",
   -- special things inside a comment

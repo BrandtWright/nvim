@@ -27,6 +27,7 @@ return {
   bright_red = { fg = colors.bright_red },
 
   orange = { fg = colors.orange },
+  bright_orange = { fg = colors.bright_orange },
 
   yellow = { fg = colors.yellow },
   yellow_on_black = { fg = colors.yellow, bg = colors.black },
@@ -52,7 +53,6 @@ return {
   magenta_undercurl = { undercurl = true, fg = colors.magenta },
 
   rose = { fg = colors.rose },
-  bright_gold = { fg = colors.bright_gold },
 
   -- Folded
   primary_accent = {

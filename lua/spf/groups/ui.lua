@@ -255,7 +255,7 @@ return {
 
   -- hl-StatusLineNC
   -- Status lines of not-current windows.
-  StatusLineNC = c("bar_inactive"),
+  StatusLineNC = c("bar_unfocused"),
 
   -- hl-StatusLineTerm
   -- Status line of |terminal| window.
@@ -284,7 +284,7 @@ return {
 
   -- hl-WinBarNC
   -- Window bar of not-current windows.
-  WinBarNC = c("bar_inactive"),
+  WinBarNC = c("bar_unfocused"),
 
   -- hl-ComplMatchIns
   -- Matched text of the currently inserted completion.

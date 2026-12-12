@@ -13,7 +13,6 @@ return {
   blue = p("normal", "blue") or "#86a7d2", --  oklch(72% 0.073 255)
   magenta = p("normal", "magenta") or "#a690c0", --  oklch(69% 0.073 305)
   orange = p("normal", "orange") or "#d7a178", --  oklch(75% 0.085 58)
-  gold = p("normal", "gold") or "#9a8044", --  oklch(61.1% 0.085 86)
   rose = p("normal", "rose") or "#de9ebc", --  oklch(76.9% 0.085 350)
 
   bright_black = p("bright", "black") or "#877366", --  oklch(57.1% 0.032 55)
@@ -26,7 +25,6 @@ return {
   bright_magenta = p("bright", "magenta") or "#bfa9da", --  oklch(77% 0.073 305)
   bright_orange = p("bright", "orange") or "#f2ba90", --  oklch(83% 0.085 58)
   bright_rose = p("bright", "rose") or "#f9b7d6", --  oklch(84.9% 0.086 349)
-  bright_gold = p("bright", "gold") or "#b3985c", --  oklch(69.1% 0.085 86)
 
   dark_green = p("ui", "diff_add") or "#233323", --  oklch(30.2% 0.035 145)
   dark_yellow = p("ui", "diff_change") or "#322e19", --  oklch(29.9% 0.035 99)

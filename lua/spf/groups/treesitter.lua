@@ -8,7 +8,7 @@ return {
   ["@variable"] = "Identifier",
   -- built-in variable names (e.g. `this`, `self`) -- a builtin is still a
   -- variable; follow the Identifier category rather than nvim's default Special
-  -- (gold). See the "builtins follow their category" rule.
+  -- (bright orange). See the "builtins follow their category" rule.
   ["@variable.builtin"] = "Identifier",
   -- parameters of a function -- italic, so a "passed in" variable is instantly
   -- distinguishable from a local (white). Same base color, just slanted; mirrors
