@@ -61,6 +61,37 @@ M.load = function()
   return cache or nil
 end
 
+--- Returns the concept `name` from `data.concepts`, keeping only valid parts: fg
+--- and bg as #rrggbb, style as a string. nil for a concept the file lacks. Pure.
+---@param data table|nil
+---@param name string e.g. "error", "selection"
+---@return { fg: string?, bg: string?, style: string? }|nil
+M.concept_of = function(data, name)
+  local concepts = type(data) == "table" and data.concepts
+  local concept = type(concepts) == "table" and concepts[name]
+  if type(concept) ~= "table" then
+    return nil
+  end
+  local result = {}
+  for _, part in ipairs({ "fg", "bg" }) do
+    local value = concept[part]
+    if type(value) == "string" and value:match("^#%x%x%x%x%x%x$") then
+      result[part] = value
+    end
+  end
+  if type(concept.style) == "string" then
+    result.style = concept.style
+  end
+  return result
+end
+
+--- A concept from the theme file, or nil.
+---@param name string
+---@return { fg: string?, bg: string?, style: string? }|nil
+M.concept = function(name)
+  return M.concept_of(M.load(), name)
+end
+
 --- A palette color from the theme file, or nil.
 ---@param group string
 ---@param name string

@@ -1,4 +1,7 @@
 -- Treesitter @capture groups.        see :help treesitter-highlight-groups
+-- c(concept): a theme concept's colors (spf/concepts), set on the group itself.
+local c = require("spf.concepts").get
+
 return {
   -- various variable names -- the identifier family (this, @variable.member,
   -- @property) all link to Identifier so there's one source of truth.
@@ -174,13 +177,13 @@ return {
   -- six levels ought to be enough for anybody
   ["@markup.heading.6"] = {},
   -- block quotes
-  ["@markup.quote"] = "italic",
+  ["@markup.quote"] = c("quote"),
   -- math environments (e.g. `$ ... $` in LaTeX)
   ["@markup.math"] = {},
   -- text references, footnotes, citations, etc.
-  ["@markup.link"] = "blue",
+  ["@markup.link"] = c("link"),
   -- link, reference descriptions
-  ["@markup.link.label"] = "blue",
+  ["@markup.link.label"] = c("link"),
   -- URL-style links
   ["@markup.link.url"] = "magenta",
   -- literal or verbatim text (e.g. inline code)

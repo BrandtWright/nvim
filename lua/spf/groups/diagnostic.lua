@@ -1,7 +1,10 @@
 -- Diagnostic groups -> primitives.           see :help diagnostic-highlights
+-- c(concept): a theme concept's colors (spf/concepts), set on the group itself.
+local c = require("spf.concepts").get
+
 return {
   -- hl-DiagnosticError
-  DiagnosticError = "red",
+  DiagnosticError = c("error"),
   -- hl-DiagnosticVirtualTextError
   DiagnosticVirtualTextError = "red_on_black",
   -- hl-DiagnosticVirtualLinesError
@@ -14,7 +17,7 @@ return {
   DiagnosticUnderlineError = "red_undercurl",
 
   -- hl-DiagnosticWarn
-  DiagnosticWarn = "yellow",
+  DiagnosticWarn = c("warning"),
   -- hl-DiagnosticVirtualTextWarn
   DiagnosticVirtualTextWarn = "yellow_on_black",
   -- hl-DiagnosticVirtualLinesWarn
@@ -27,7 +30,7 @@ return {
   DiagnosticUnderlineWarn = "yellow_undercurl",
 
   -- hl-DiagnosticInfo
-  DiagnosticInfo = "blue",
+  DiagnosticInfo = c("info"),
   -- hl-DiagnosticVirtualTextInfo
   DiagnosticVirtualTextInfo = "blue_on_black",
   -- hl-DiagnosticVirtualLinesInfo
@@ -40,7 +43,7 @@ return {
   DiagnosticUnderlineInfo = "blue_undercurl",
 
   -- hl-DiagnosticHint
-  DiagnosticHint = "magenta",
+  DiagnosticHint = c("hint"),
   -- hl-DiagnosticVirtualTextHint
   DiagnosticVirtualTextHint = "magenta_on_black",
   -- hl-DiagnosticVirtualLinesHint
@@ -53,7 +56,7 @@ return {
   DiagnosticUnderlineHint = "magenta_undercurl",
 
   -- hl-DiagnosticOk
-  DiagnosticOk = "green",
+  DiagnosticOk = c("success"),
   -- hl-DiagnosticVirtualTextOk
   DiagnosticVirtualTextOk = "green_on_black",
   -- hl-DiagnosticVirtualLinesOk

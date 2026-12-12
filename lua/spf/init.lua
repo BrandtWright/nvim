@@ -3,7 +3,8 @@
 -- Assembles the theme from its parts and applies it:
 --   spf/palette      -- raw hex, from ~/.config/spf/theme.json with fallbacks
 --   spf/primitives   -- named styles built from the palette
---   spf/groups/*     -- semantic group -> primitive (or group) link maps
+--   spf/concepts     -- the theme's concepts, from ~/.config/spf/theme.json
+--   spf/groups/*     -- semantic group -> concept, primitive or group
 --
 -- colors/spf.lua is a thin entry that calls apply(); all the data lives here.
 -- See :help group-name / highlight-groups / diagnostic-highlights /
@@ -98,9 +99,13 @@ function M.apply()
       vim.api.nvim_set_hl(0, group, keyset)
     end
   end
+  -- A group's entry is a link (a name), a concept's colors (a non-empty table,
+  -- from spf/concepts), or `{}` (Neovim's default, above).
   for group, link in pairs(theme.links) do
     if type(link) == "string" and link ~= "" then
       vim.api.nvim_set_hl(0, group, { link = link, default = false })
+    elseif is_nonempty_table(link) then
+      vim.api.nvim_set_hl(0, group, link)
     end
   end
 

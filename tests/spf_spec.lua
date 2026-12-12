@@ -140,7 +140,8 @@ describe("colors/spf coverage", function()
       owned[name] = true
     end
     for name, target in pairs(theme.links) do
-      if type(target) == "string" and target ~= "" then
+      -- A link, or a concept's colors set on the group itself.
+      if (type(target) == "string" and target ~= "") or (type(target) == "table" and next(target) ~= nil) then
         owned[name] = true
       end
     end

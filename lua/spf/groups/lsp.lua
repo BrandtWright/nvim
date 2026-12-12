@@ -1,4 +1,7 @@
 -- LSP reference + semantic-token groups.            see :help lsp-highlight
+-- c(concept): a theme concept's colors (spf/concepts), set on the group itself.
+local c = require("spf.concepts").get
+
 return {
   -- used for highlighting "text" references
   LspReferenceText = "bold",
@@ -9,7 +12,7 @@ return {
   -- used for highlighting reference targets (e.g. in a hover range)
   LspReferenceTarget = "bold",
   -- used for highlighting inlay hints
-  LspInlayHint = "bright_black",
+  LspInlayHint = c("dim"),
 
   ------------------------------------------------------------------------------
   -- LSP Semantic Highlights                       see: :help 'highlight-groups'

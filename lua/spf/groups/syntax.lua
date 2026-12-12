@@ -1,7 +1,10 @@
 -- Syntax highlight groups -> primitives.            see :help 'group-name'
+-- c(concept): a theme concept's colors (spf/concepts), set on the group itself.
+local c = require("spf.concepts").get
+
 return {
   -- any comment
-  Comment = "bright_black",
+  Comment = c("dim"),
 
   -- any variable name
   Identifier = "white",

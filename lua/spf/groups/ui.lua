@@ -1,21 +1,24 @@
 -- UI highlight groups -> primitives.           see :help 'highlight-groups'
+-- c(concept): a theme concept's colors (spf/concepts), set on the group itself.
+local c = require("spf.concepts").get
+
 return {
   -- Normal text.
-  Normal = "white_on_black",
+  Normal = c("document"),
 
   -- hl-Search
   -- Last search pattern highlighting (see 'hlsearch').
   -- Also used for similar items that need to stand out.
-  Search = "black_on_yellow",
+  Search = c("search_match"),
   -- hl-CurSearch
   -- Current match for the last search pattern (see 'hlsearch').
   -- Note: This is correct after a search, but may get outdated if
   -- changes are made or the screen is redrawn.
-  CurSearch = "black_on_red",
+  CurSearch = c("current_match"),
   -- hl-IncSearch
   -- 'incsearch' highlighting; also used for the text replaced with
   -- ":s///c".
-  IncSearch = "black_on_green",
+  IncSearch = c("typing_match"),
 
   -- hl-Title
   -- Titles for output from ":set all", ":autocmd" etc.
@@ -27,7 +30,7 @@ return {
 
   -- hl-FloatBorder
   -- Border of floating windows.
-  FloatBorder = "bright_black",
+  FloatBorder = c("border"),
 
   -- hl-FloatTitle
   -- Title of floating windows.
@@ -51,19 +54,19 @@ return {
 
   -- hl-DiffAdd
   -- Diff mode: Added line. |diff.txt|
-  DiffAdd = "nothing_on_dark_green",
+  DiffAdd = c("added_line"),
 
   -- hl-DiffChange
   -- Diff mode: Changed line. |diff.txt|
-  DiffChange = "nothing_on_dark_yellow",
+  DiffChange = c("changed_line"),
 
   -- hl-DiffDelete
   -- Diff mode: Deleted line. |diff.txt|
-  DiffDelete = "nothing_on_dark_red",
+  DiffDelete = c("removed_line"),
 
   -- hl-DiffText
   -- Diff mode: Changed text within a changed line. |diff.txt|
-  DiffText = "nothing_on_dark_blue",
+  DiffText = c("changed_text"),
 
   -- hl-EndOfBuffer
   -- Filler lines (~) after the end of the buffer.
@@ -106,7 +109,7 @@ return {
   -- hl-CursorLine
   -- Screen-line at the cursor, when 'cursorline' is set.
   -- Low-priority if foreground (ctermfg OR guifg) is not set.
-  CursorLine = "nothing_on_cursorline",
+  CursorLine = c("cursor_line"),
 
   -- hl-CursorLineNr
   -- Like LineNr when 'cursorline' is set and 'cursorlineopt'
@@ -127,13 +130,13 @@ return {
 
   -- hl-Pmenu
   -- Popup menu: Normal item.
-  Pmenu = "nothing_on_secondary_accent",
+  Pmenu = c("raised"),
 
   -- hl-PmenuSel
   -- Popup menu: Selected item. Combined with |hl-Pmenu|. The accent, inverted,
   -- as the chosen row is in GTK and Qt menus, dmenu and vifm's tabs: the picker
   -- and the file tree link their cursor line here too.
-  PmenuSel = "tertiary_accent",
+  PmenuSel = c("selected_item"),
 
   -- hl-PmenuSbar
   -- Popup menu: Scrollbar. Grey, as the selected item was: the accent is
@@ -179,7 +182,7 @@ return {
   -- hl-LineNr
   -- Line number for ":number" and ":#" commands, and when 'number'
   -- or 'relativenumber' option is set.
-  LineNr = "bright_black",
+  LineNr = c("dim"),
 
   -- hl-LineNrAbove
   -- Line number for when the 'relativenumber'
@@ -223,7 +226,7 @@ return {
   -- hl-SpellBad
   -- Word that is not recognized by the spellchecker. |spell|
   -- Combined with the highlighting used otherwise.
-  SpellBad = "undercurl_red",
+  SpellBad = c("spelling"),
 
   -- hl-SpellCap
   -- Word that should start with a capital. |spell|
@@ -244,11 +247,11 @@ return {
 
   -- hl-StatusLine
   -- Status line of current window.
-  StatusLine = "primary_accent",
+  StatusLine = c("bar"),
 
   -- hl-StatusLineNC
   -- Status lines of not-current windows.
-  StatusLineNC = "secondary_accent",
+  StatusLineNC = c("bar_inactive"),
 
   -- hl-StatusLineTerm
   -- Status line of |terminal| window.
@@ -273,11 +276,11 @@ return {
 
   -- hl-WinBar
   -- Window bar of current window.
-  WinBar = "primary_accent",
+  WinBar = c("bar"),
 
   -- hl-WinBarNC
   -- Window bar of not-current windows.
-  WinBarNC = "secondary_accent",
+  WinBarNC = c("bar_inactive"),
 
   -- hl-ComplMatchIns
   -- Matched text of the currently inserted completion.
@@ -293,7 +296,7 @@ return {
 
   -- hl-Directory
   -- Directory names (and other special names in listings).
-  Directory = "blue",
+  Directory = c("directory"),
 
   -- hl-Substitute
   -- |:substitute| replacement text highlighting.
@@ -302,14 +305,14 @@ return {
   -- hl-MatchParen
   -- Character under the cursor or just before it, if it
   -- is a paired bracket, and its match. |pi_paren.txt|
-  MatchParen = "white_on_bright_black_bold",
+  MatchParen = c("matching_bracket"),
 
   -- hl-NonText
   -- '@' at the end of the window, characters from 'showbreak'
   -- and other characters that do not really exist in the text
   -- (e.g., ">" displayed when a double-wide character doesn't
   -- fit at the end of the line). See also |hl-EndOfBuffer|.
-  NonText = "bright_black",
+  NonText = c("dim"),
 
   -- hl-Normal
   -- Normal text.
@@ -326,7 +329,7 @@ return {
 
   -- hl-Visual
   -- Visual mode selection.
-  Visual = "nothing_on_visual",
+  Visual = c("selection"),
 
   -- hl-VisualNOS
   -- Visual mode selection when vim is "Not Owning the Selection".
