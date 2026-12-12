@@ -1,7 +1,7 @@
 -- Health provider for this config: `:checkhealth bw`.
 --
 -- The config shells out to a handful of external tools. Most fail soft (a
--- picker returns nothing, the spf palette falls back to baked-in colors, an
+-- picker returns nothing, an
 -- export keymap errors), so a missing tool is otherwise only discovered when a
 -- feature silently does nothing. This surfaces the whole inventory at once.
 --
@@ -38,7 +38,6 @@ M.tools = {
   { section = "core", name = "npm", level = "required", reason = "installing npm-based Mason tools" },
   { section = "core", name = "python3", level = "optional", reason = "pip-based Mason tools, e.g. ansible-lint (also needs the venv module)" },
   { section = "features", name = "snote", level = "optional", reason = "slipbox: :SlipNew / :SlipEdit / save" },
-  { section = "features", name = "xrdb", level = "optional", reason = "spf palette from xresources (falls back to baked-in colors)" },
   { section = "features", name = "dotfile-list", level = "optional", reason = "<leader>f. dotfiles picker" },
   { section = "features", name = "dict", level = "optional", reason = "<leader>sw dictionary lookup" },
   { section = "features", name = "pandoc", level = "optional", reason = "markdown export (<leader>mp / HTML)" },

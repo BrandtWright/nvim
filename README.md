@@ -17,8 +17,8 @@ Optional, enabling specific features:
 
 - **`python3`** (with the `venv` module) — pip-based Mason tools such as
   ansible-lint.
-- **`xrdb`** — source of the `spf` colorscheme palette (falls back to baked-in
-  colors if absent).
+- **`~/.config/spf/theme.json`** — the `spf` colorscheme's palette, a file
+  written by the dotfiles (falls back to baked-in colors if absent).
 - **[`snote`][snote]** — required by the slipbox (`:SlipNew` / `:SlipEdit` / save).
 - **`dict`**, **`pandoc`** + **`zathura`** — used by individual
   keymaps/ftplugins (dictionary lookup, markdown export).

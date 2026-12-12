@@ -1,7 +1,7 @@
 -- SPF colorscheme.
 --
 -- Assembles the theme from its parts and applies it:
---   spf/palette      -- raw hex, from xresources with fallbacks
+--   spf/palette      -- raw hex, from ~/.config/spf/theme.json with fallbacks
 --   spf/primitives   -- named styles built from the palette
 --   spf/groups/*     -- semantic group -> primitive (or group) link maps
 --
