@@ -11,7 +11,7 @@ return {
         vim.cmd("hi! link RenderMarkdownH4Bg markdownH4")
         vim.cmd("hi! link RenderMarkdownH5Bg markdownH5")
         vim.cmd("hi! link RenderMarkdownH6Bg markdownH6")
-        vim.cmd("hi! link RenderMarkdownQuote1 Special")
+        vim.cmd("hi! link RenderMarkdownQuote1 markdownBlockquote")
         vim.cmd("hi! link RenderMarkdownQuote2 RenderMarkdownQuote1")
         vim.cmd("hi! link RenderMarkdownQuote3 RenderMarkdownQuote1")
         vim.cmd("hi! link RenderMarkdownQuote4 RenderMarkdownQuote1")
@@ -34,8 +34,18 @@ return {
         vim.cmd("hi! link RenderMarkdownBullet markdownListMarker")
       end)
 
+      -- Headings' bands and code blocks end at textwidth, as the text does
+      -- (after/ftplugin/markdown.vim sets 80): as wide as their text, and at
+      -- least 80 columns, not the window's width.
+      local textwidth = 80
       local my_opts = {
+        heading = {
+          width = "block",
+          min_width = textwidth,
+        },
         code = {
+          width = "block",
+          min_width = textwidth,
           right_pad = 2,
           left_pad = 2,
         },

@@ -35,6 +35,13 @@ describe("spf.concepts.keyset", function()
     assert.same({ fg = "#aaaaaa", bold = true }, concepts.keyset(nil, { fg = "#aaaaaa", style = "bold" }))
   end)
 
+  it("sets every attribute of a style with more than one", function()
+    assert.same(
+      { fg = "#aaaaaa", bold = true, italic = true },
+      concepts.keyset(nil, { fg = "#aaaaaa", style = "bold italic" })
+    )
+  end)
+
   it("colors only the line for undercurl", function()
     assert.same({ sp = "#c88484", undercurl = true }, concepts.keyset(nil, { fg = "#c88484", style = "undercurl" }))
   end)

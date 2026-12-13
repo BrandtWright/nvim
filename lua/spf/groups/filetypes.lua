@@ -6,7 +6,8 @@ return {
   -- Vimdoc
   ["@label.vimdoc"] = "Function",
 
-  -- markdown
+  -- markdown: headings on bands, body text (the theme's heading concepts);
+  -- markers (bullets, numbers, a quote's bar, rules) dim; code on the panel
   markdownH1 = c("heading_1"),
   markdownH2 = c("heading_2"),
   markdownH3 = c("heading_3"),
@@ -19,13 +20,13 @@ return {
   ["@markup.heading.4.markdown"] = "markdownH4",
   ["@markup.heading.5.markdown"] = "markdownH5",
   ["@markup.heading.6.markdown"] = "markdownH6",
-  markdownCode = "nothing_on_cursorline",
+  markdownCode = c("code"),
   markdownCodeBlock = "markdownCode",
   markdownCodeDelimiter = {},
-  markdownBlockquote = {},
-  markdownListMarker = "Special",
-  markdownOrderedListMarker = {},
-  markdownRule = {},
+  markdownBlockquote = c("markup"),
+  markdownListMarker = c("markup"),
+  markdownOrderedListMarker = "markdownListMarker",
+  markdownRule = "markdownBlockquote",
   markdownHeadingRule = {},
   markdownUrlDelimiter = {},
   markdownLinkDelimiter = {},
@@ -35,6 +36,7 @@ return {
   markdownUrlTitleDelimiter = {},
   markdownLinkText = {},
   markdownIdDeclaration = {},
+  ["@punctuation.special.markdown"] = "markdownBlockquote",
 
   -- Terraform
   ["@lsp.type.type.terraform"] = "Keyword",

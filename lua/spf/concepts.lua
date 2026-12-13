@@ -37,12 +37,15 @@ M.fallbacks = {
   removed_line = { bg = colors.dark_red },
   changed_text = { bg = colors.dark_blue },
   added_text = { fg = colors.bright_green, bg = colors.strong_green },
-  heading_1 = { fg = colors.bright_red, style = "bold" },
-  heading_2 = { fg = colors.red, style = "bold" },
-  heading_3 = { fg = colors.bright_orange, style = "bold" },
-  heading_4 = { fg = colors.orange },
-  heading_5 = { fg = colors.yellow },
-  heading_6 = { fg = colors.yellow, style = "italic" },
+  focus = { fg = colors.focus },
+  heading_1 = { fg = colors.white, bg = colors.heading_1_background, style = "bold italic" },
+  heading_2 = { fg = colors.white, bg = colors.heading_2_background, style = "bold" },
+  heading_3 = { fg = colors.white, bg = colors.heading_3_background },
+  heading_4 = { fg = colors.white, bg = colors.heading_4_background },
+  heading_5 = { fg = colors.white, bg = colors.heading_5_background },
+  heading_6 = { fg = colors.white, bg = colors.heading_6_background },
+  markup = { fg = colors.bright_black },
+  code = { fg = colors.white, bg = colors.cursorline },
   link = { fg = colors.blue },
   quote = { fg = colors.bright_black, style = "italic" },
   spelling = { fg = colors.red, style = "undercurl" },
@@ -50,8 +53,9 @@ M.fallbacks = {
 }
 
 --- A concept as a highlight keyset. Pure: the theme file's concept (or nil)
---- over the fallback, part by part. A style sets its attribute; undercurl
---- colors only the line (sp), so the text keeps its own color.
+--- over the fallback, part by part. A style sets its attributes (one or more,
+--- such as "bold italic"); undercurl colors only the line (sp), so the text
+--- keeps its own color.
 ---@param from_file { fg: string?, bg: string?, style: string? }|nil
 ---@param fallback { fg: string?, bg: string?, style: string? }
 ---@return table keyset for nvim_set_hl
@@ -61,12 +65,14 @@ M.keyset = function(from_file, fallback)
   local bg = from_file.bg or fallback.bg
   local style = from_file.style or fallback.style
   local keyset = { fg = fg, bg = bg }
-  if style == "undercurl" then
-    keyset.fg = nil
-    keyset.sp = fg
-    keyset.undercurl = true
-  elseif style == "bold" or style == "italic" or style == "underline" then
-    keyset[style] = true
+  for attribute in (style or ""):gmatch("%S+") do
+    if attribute == "undercurl" then
+      keyset.fg = nil
+      keyset.sp = fg
+      keyset.undercurl = true
+    elseif attribute == "bold" or attribute == "italic" or attribute == "underline" then
+      keyset[attribute] = true
+    end
   end
   return keyset
 end

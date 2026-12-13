@@ -187,11 +187,11 @@ return {
   -- URL-style links
   ["@markup.link.url"] = "magenta",
   -- literal or verbatim text (e.g. inline code)
-  ["@markup.raw"] = "orange",
+  ["@markup.raw"] = "markdownCode",
   -- literal or verbatim text as a stand-alone block
   ["@markup.raw.block"] = {},
   -- list markers
-  ["@markup.list"] = {},
+  ["@markup.list"] = "markdownListMarker",
   -- checked todo-style list markers -- a checkbox is a status indicator; "done"
   -- anchors on DiagnosticOk (green), like success/added (item 12).
   ["@markup.list.checked"] = "DiagnosticOk",

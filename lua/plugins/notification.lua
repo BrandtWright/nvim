@@ -2,16 +2,6 @@ local highlights = require("bw.util.highlights")
 
 return {
   {
-    "folke/noice.nvim",
-    opts = function()
-      highlights.on_colorscheme("NoiceHighlights", function()
-        vim.cmd("hi! link NoiceCmdlinePopupBorder Special")
-        vim.cmd("hi! link NoiceCmdlineIcon Special")
-        vim.cmd("hi! link NoiceCmdlinePopupTitle Special")
-      end)
-    end,
-  },
-  {
     "folke/snacks.nvim",
     opts = function()
       highlights.on_colorscheme("SnacksNotifierHighlights", function()

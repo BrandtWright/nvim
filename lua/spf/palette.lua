@@ -41,4 +41,13 @@ return {
   cursorline = p("ui", "cursor_line") or "#231d18", --  oklch(23.6% 0.013 62)
   selected_item = p("ui", "selected_item_background") or "#443932", --  oklch(35.4% 0.020 54)
   visual_selection = p("ui", "visual_selection") or "#392f29", --  oklch(31.4% 0.018 53)
+  focus = p("ui", "focus") or "#9a8556", --  oklch(62.5% 0.069 86)
+
+  -- Heading bands: the browns' ladder in six even steps, H1 to H6
+  heading_1_background = p("ui", "heading_1_background") or "#443932", --  oklch(35.4% 0.020 54)
+  heading_2_background = p("ui", "heading_2_background") or "#3d332d", --  oklch(33.0% 0.018 53)
+  heading_3_background = p("ui", "heading_3_background") or "#372d28", --  oklch(30.7% 0.017 48)
+  heading_4_background = p("ui", "heading_4_background") or "#302822", --  oklch(28.4% 0.016 59)
+  heading_5_background = p("ui", "heading_5_background") or "#29221d", --  oklch(25.8% 0.014 58)
+  heading_6_background = p("ui", "heading_6_background") or "#231d18", --  oklch(23.6% 0.013 62)
 }
