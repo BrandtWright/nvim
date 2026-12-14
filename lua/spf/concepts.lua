@@ -23,7 +23,7 @@ M.fallbacks = {
   search_match = { fg = colors.black, bg = colors.yellow },
   current_match = { fg = colors.black, bg = colors.red },
   typing_match = { fg = colors.black, bg = colors.green },
-  matching_bracket = { fg = colors.white, bg = colors.bright_black, style = "bold" },
+  matching_bracket = { fg = colors.bright_white, bg = colors.selected_item, style = "bold" },
   error = { fg = colors.red },
   warning = { fg = colors.yellow },
   info = { fg = colors.blue },
