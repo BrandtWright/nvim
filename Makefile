@@ -32,7 +32,7 @@ LUALS       ?=
 STYLUA      ?=
 
 # Tool versions CI pins (.github/workflows/ci.yml); keep these in sync with it.
-STYLUA_VERSION       := 2.5.2
+STYLUA_VERSION       := 2.6.0
 MARKDOWNLINT_VERSION := 0.22.1
 
 .PHONY: test deps clean-deps lint lint-types format format-check check
