@@ -1,4 +1,3 @@
-local highlights = require("bw.util.highlights")
 local yoda = [[
 ⠀⢀⣠⣄⣀⣀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⣴⣶⡾⠿⠿⠿⠿⢷⣶⣦⣤⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⢰⣿⡟⠛⠛⠛⠻⠿⠿⢿⣶⣶⣦⣤⣤⣀⣀⡀⣀⣴⣾⡿⠟⠋⠉⠀⠀⠀⠀⠀⠀⠀⠀⠉⠙⠻⢿⣷⣦⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⣀⣀⣀⣀⣀⣀⡀
@@ -43,14 +42,6 @@ local my_keys = {
   { icon = " ", key = "q", desc = "Quit", action = quit_action },
 }
 
-local function apply_colors()
-  vim.cmd("hi! link SnacksDashboardHeader Type")
-  vim.cmd("hi! link SnacksDashboardDesc Identifier")
-  vim.cmd("hi! link SnacksDashboardKey Special")
-  vim.cmd("hi! link SnacksDashboardFooter Identifier")
-  vim.cmd("hi! link SnacksDashboardIcon Special")
-end
-
 local function dashboard()
   Snacks.dashboard()
 end
@@ -59,8 +50,6 @@ return {
   {
     "folke/snacks.nvim",
     opts = function(_, opts)
-      highlights.on_colorscheme("DashboardHighlights", apply_colors)
-
       local my_opts = {
         dashboard = {
           preset = { keys = my_keys },

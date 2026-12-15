@@ -15,6 +15,15 @@ return {
   -- the completion menu (PmenuSel), dmenu and the terminal's lists
   SnacksPickerListCursorLine = c("selected_item"),
 
+  -- snacks.nvim's dashboard is UI, so its colours are the UI's, not code's:
+  -- the keys to press in the UI's one accent, their icons dim, the text body
+  -- text; the header (Yoda) green
+  SnacksDashboardKey = c("focus"),
+  SnacksDashboardIcon = c("dim"),
+  SnacksDashboardDesc = "Normal",
+  SnacksDashboardFooter = "Normal",
+  SnacksDashboardHeader = "green",
+
   -- noice.nvim's command line, for commands and searches alike: where your
   -- typing goes, so the UI's one accent
   NoiceCmdlinePopupBorder = c("focus"),
