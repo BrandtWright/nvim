@@ -45,7 +45,6 @@ return {
         },
         code = {
           width = "block",
-          min_width = textwidth,
           right_pad = 2,
           left_pad = 2,
         },
