@@ -36,6 +36,36 @@ map("v", "<", "<gv")
 map("v", ">", ">gv")
 
 --------------------------------------------------------------------------------
+-- Incremental Selection
+--------------------------------------------------------------------------------
+-- LazyVim binds these through flash.nvim, which is disabled in
+-- lua/plugins/lazyvim.lua. This is what Neovim 0.12's built-in visual `an`/`in`
+-- do, called directly because mini.ai uses those keys for its own textobjects.
+---@param direction 1|-1 1 expands to the parent node, -1 shrinks to the child
+---@param count integer
+local function select_node(direction, count)
+  if vim.treesitter.get_parser(nil, nil, { error = false }) then
+    local select = require("vim.treesitter._select")
+    local step = direction > 0 and select.select_parent or select.select_child
+    step(count)
+  else
+    vim.lsp.buf.selection_range(direction * count)
+  end
+end
+
+map("n", "<C-Space>", function()
+  local count = vim.v.count1
+  vim.cmd("normal! v")
+  select_node(1, count)
+end, { desc = "Select Node" })
+map("x", "<C-Space>", function()
+  select_node(1, vim.v.count1)
+end, { desc = "Expand Selection to Parent Node" })
+map("x", "<BS>", function()
+  select_node(-1, vim.v.count1)
+end, { desc = "Shrink Selection to Child Node" })
+
+--------------------------------------------------------------------------------
 -- Windows
 --------------------------------------------------------------------------------
 map("n", "<leader>ws", "<cmd>split<cr>", { desc = "Horizontal Split", silent = true })
