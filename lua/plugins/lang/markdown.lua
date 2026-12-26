@@ -2,6 +2,17 @@ local highlights = require("bw.util.highlights")
 
 return {
   {
+    -- nvim-treesitter's indentexpr returns the bullet's own indent for every
+    -- line of a list item, so gq loses the hanging indent. Without it, Vim's
+    -- own list formatting ('n' in formatoptions, plus autoindent) lines the
+    -- text up after the marker.
+    --
+    -- `setlocal indentexpr=` in after/ftplugin/markdown.vim doesn't work:
+    -- LazyVim reads an empty value as unset and fills it in again.
+    "nvim-treesitter/nvim-treesitter",
+    opts = { indent = { disable = { "markdown" } } },
+  },
+  {
     "MeanderingProgrammer/render-markdown.nvim",
     opts = function(_, opts)
       highlights.on_colorscheme("RenderMarkdownHighlights", function()

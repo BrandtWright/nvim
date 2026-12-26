@@ -26,4 +26,14 @@ describe("markdown formatting", function()
     local condition = conform_spec().opts.formatters["markdownlint-cli2"].condition
     assert.is_true(condition())
   end)
+
+  it("leaves treesitter indent off, so gq keeps the hanging indent", function()
+    local disabled
+    for _, spec in ipairs(require("plugins.lang.markdown")) do
+      if spec[1] == "nvim-treesitter/nvim-treesitter" then
+        disabled = spec.opts.indent.disable
+      end
+    end
+    assert.same({ "markdown" }, disabled)
+  end)
 end)
